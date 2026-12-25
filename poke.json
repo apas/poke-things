@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/apas/poke-things/main/poke.json",
+  "client_name": "Poke (personal setup)",
+  "redirect_uris": ["https://poke.com/api/v1/mcp/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "todos:write"
+}
